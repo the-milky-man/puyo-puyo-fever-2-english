@@ -12,7 +12,7 @@ A free, unofficial English translation patch by milkyman, made with the help of 
 
 All 66 story scenes, the menus, items, letters, library books, and minigame menus and rules.
 
-The voices, the name entry letters, the music player comments and the DS Download Play guest screens are still in Japanese.
+The voices, the name entry letters and the DS Download Play guest screens are still in Japanese.
 
 ## How to use it
 
